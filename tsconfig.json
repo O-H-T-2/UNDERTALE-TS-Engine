@@ -1,0 +1,33 @@
+{
+	"compilerOptions": {
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata" : true,
+		"target": "es2025",
+		"module": "esnext",
+		"sourceMap": true,
+
+		"lib": ["ES2023", "DOM", "ES2022.Error"],
+		"types": ["vite/client", "node", "phaser"],
+		"skipLibCheck": true,
+		"noImplicitAny": false,
+		/* Bundler mode */
+		"moduleResolution": "bundler",
+		"allowImportingTsExtensions": true,
+		"verbatimModuleSyntax": true,
+		"moduleDetection": "force",
+		"noEmit": true,
+		"ignoreDeprecations": "6.0",
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["src/*"]
+		},
+
+		/* Linting */
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"erasableSyntaxOnly": false,
+		"noFallthroughCasesInSwitch": true,
+		"strict": true,
+		
+	}
+}
